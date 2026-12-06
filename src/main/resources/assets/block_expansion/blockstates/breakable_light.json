@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "block_expansion:block/breakable_light" }
+  }
+}

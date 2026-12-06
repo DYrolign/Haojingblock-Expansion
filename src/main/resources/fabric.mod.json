@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "block_expansion",
+	"version": "${version}",
+	"name": "Haojing Block Expansion",
+	"description": "Adds more functional blocks for Survival mode.",
+	"authors": [
+		"dYrolign"
+	],
+	"contact": {
+		"homepage": "https://haojingblock.cn",
+		"sources": ""
+	},
+	"license": "",
+	"icon": "assets/block_expansion/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"cn.haojingblock.HaojingBlockExpansion"
+		],
+		"client": [
+			"cn.haojingblock.HaojingBlockExpansionClient"
+		],
+		"fabric-datagen": [
+			"cn.haojingblock.datagen.ModDataGenerator"
+		]
+	},
+	"mixins": [
+		"block_expansion.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
